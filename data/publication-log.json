@@ -1,11 +1,20 @@
 {
-  "generatedAt": "2026-12-21T21:08:11.590Z",
+  "generatedAt": "2026-12-22T19:26:01.989Z",
   "summary": {
     "published": 0,
     "failed": 0,
-    "skipped": 53
+    "skipped": 54
   },
   "events": [
+    {
+      "timestamp": "2026-12-22T19:26:01.988Z",
+      "channel": "Pinterest",
+      "siteId": null,
+      "siteName": null,
+      "status": "ignorado",
+      "destination": "Pinterest",
+      "message": "Credencial PINTEREST_ACCESS_TOKEN ausente; nenhuma publicação realizada."
+    },
     {
       "timestamp": "2026-12-21T21:08:11.589Z",
       "channel": "Pinterest",
